@@ -1,0 +1,22 @@
+{
+  "filePath": ".spec-workflow/steering/product.md",
+  "currentVersion": 2,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-12-01T02:30:14.488Z",
+      "trigger": "initial",
+      "approvalId": "approval_1764556214480_kumg6t2kd",
+      "approvalTitle": "Product Overview - EduLearn 線上教育平台 MVP"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2025-12-01T02:32:23.796Z",
+      "trigger": "approved",
+      "approvalId": "approval_1764556214480_kumg6t2kd",
+      "approvalTitle": "Product Overview - EduLearn 線上教育平台 MVP"
+    }
+  ]
+}

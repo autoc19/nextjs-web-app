@@ -1,0 +1,16 @@
+{
+  "id": "snapshot_1764556343796_8eqkjq1dd",
+  "approvalId": "approval_1764556214480_kumg6t2kd",
+  "approvalTitle": "Product Overview - EduLearn 線上教育平台 MVP",
+  "version": 2,
+  "timestamp": "2025-12-01T02:32:23.796Z",
+  "trigger": "approved",
+  "status": "pending",
+  "content": "# Product Overview\r\n\r\n## Product Purpose\r\n\r\n**EduLearn** 是一個現代化的線上教育平台 MVP，旨在為學習者提供便捷的課程瀏覽與學習體驗。本平台解決傳統教育的時空限制問題，讓用戶可以隨時隨地進行自主學習。\r\n\r\n**核心價值主張**：\r\n- 提供直觀的課程發現與學習體驗\r\n- 支援用戶註冊與登入，實現個人化學習追蹤\r\n- MVP 階段專注於核心學習流程的驗證\r\n\r\n## Target Users\r\n\r\n### 主要用戶群體\r\n\r\n1. **自學者 (Primary)**\r\n   - 年齡：18-45 歲\r\n   - 需求：靈活的學習時間、清晰的課程結構\r\n   - 痛點：缺乏系統化學習路徑、難以追蹤學習進度\r\n\r\n2. **職場人士 (Secondary)**\r\n   - 需求：利用碎片時間提升技能\r\n   - 痛點：時間有限、需要高效的學習體驗\r\n\r\n## Key Features (MVP Scope)\r\n\r\n### 核心功能\r\n\r\n1. **用戶認證系統**\r\n   - 用戶註冊（Email + 密碼）\r\n   - 用戶登入/登出\r\n   - Session 管理\r\n\r\n2. **課程瀏覽**\r\n   - 課程列表展示\r\n   - 課程詳情頁面\r\n   - 課程分類篩選\r\n\r\n3. **學習體驗**\r\n   - 課程內容展示\r\n   - 學習進度追蹤（基礎版）\r\n\r\n### MVP 排除功能（未來迭代）\r\n- 支付系統\r\n- 視頻串流\r\n- 社群互動\r\n- 證書發放\r\n- 講師後台\r\n\r\n## Business Objectives\r\n\r\n- **驗證產品概念**：確認核心學習流程的可行性\r\n- **建立技術基礎**：使用現代化技術棧建立可擴展架構\r\n- **收集用戶反饋**：通過 MVP 獲取早期用戶洞察\r\n\r\n## Success Metrics\r\n\r\n- **技術指標**：\r\n  - Core Web Vitals 達標（LCP < 2.5s, CLS < 0.1, INP < 200ms）\r\n  - 頁面首次載入 < 3 秒\r\n  \r\n- **功能指標**：\r\n  - 用戶可完成完整的註冊→登入→瀏覽課程→查看課程詳情流程\r\n  - 認證系統穩定運作\r\n\r\n## Product Principles\r\n\r\n1. **簡潔優先 (Simplicity First)**\r\n   - MVP 階段只實現必要功能\r\n   - 避免過度設計，專注核心價值\r\n\r\n2. **性能即功能 (Performance is a Feature)**\r\n   - 遵循 Web Performance 最佳實踐\r\n   - 使用 Server Components 減少客戶端負擔\r\n\r\n3. **漸進式體驗 (Progressive Experience)**\r\n   - 即使 JavaScript 失敗，基本功能仍可運作\r\n   - 表單使用 Server Actions 確保可靠性\r\n\r\n4. **可擴展架構 (Scalable Architecture)**\r\n   - 模組化設計，便於未來功能擴展\r\n   - 遵循 Feature-Slice 架構原則\r\n\r\n## Monitoring & Visibility\r\n\r\n- **Dashboard Type**: Web-based（Next.js App Router）\r\n- **Real-time Updates**: Server Components + Suspense streaming\r\n- **Key Metrics Displayed**: 學習進度、課程完成狀態\r\n- **Sharing Capabilities**: MVP 階段暫不支援\r\n\r\n## Future Vision\r\n\r\n### Phase 2 增強功能\r\n- **視頻課程**：整合視頻播放器\r\n- **互動測驗**：課程內嵌測驗功能\r\n- **社群功能**：討論區、問答\r\n\r\n### Phase 3 商業化\r\n- **付費課程**：整合支付系統\r\n- **訂閱模式**：會員制度\r\n- **講師平台**：創作者工具\r\n\r\n### 技術演進\r\n- **Remote Access**: 支援 PWA 離線學習\r\n- **Analytics**: 學習行為分析\r\n- **Collaboration**: 學習小組功能\r\n",
+  "fileStats": {
+    "size": 3149,
+    "lines": 107,
+    "lastModified": "2025-12-01T02:30:07.716Z"
+  },
+  "comments": []
+}

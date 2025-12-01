@@ -1,0 +1,14 @@
+{
+  "filePath": ".spec-workflow/specs/auth/tasks.md",
+  "currentVersion": 1,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-12-01T02:57:28.807Z",
+      "trigger": "initial",
+      "approvalId": "approval_1764557848801_me65yumus",
+      "approvalTitle": "Auth Tasks - 20 個原子實現任務"
+    }
+  ]
+}

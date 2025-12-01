@@ -1,0 +1,14 @@
+{
+  "filePath": ".spec-workflow/specs/auth/design.md",
+  "currentVersion": 1,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-12-01T02:52:16.352Z",
+      "trigger": "initial",
+      "approvalId": "approval_1764557536346_gd2fcci59",
+      "approvalTitle": "Auth Design - 技術設計文檔"
+    }
+  ]
+}
