@@ -30,30 +30,33 @@
 
 `### The Shift: Asynchronous Dynamic Parameters`  
 `*   **The "Dao" (Logic)**: In the modern App Router architecture, the framework prepares for partial prerendering and request-time optimizations. Therefore, route parameters are no longer resolved synchronously. They are Promises that represent data that *will* arrive.`  
-``*   **Impact**: Accessing `params` or `searchParams` directly without `await` will break the build or runtime logic.``
+`*   **Impact**: Accessing `params` or `searchParams` directly without `await` will break the build or runtime logic. Both MUST be treated as Promises.`
 
 `#### Diff: Dynamic Route Parameters`  
 `| Feature | 🔴 OLD (Legacy) | 🟢 NEW (Modern Standard) |`  
 `| :--- | :--- | :--- |`  
 ``| **`page.tsx` Props** | `props.params.slug` | `(await props.params).slug` |``  
+``| **`searchParams`** | `props.searchParams.id` | `(await props.searchParams).id` |``  
 ``| **`layout.tsx` Props** | `props.params.lang` | `(await props.params).lang` |``  
 ``| **`generateMetadata`** | `params.slug` | `(await params).slug` |``
 
-`#### Code Example (Correct Usage)`
+`#### Code Example (Correct Usage)`  
+`// app/blog/[slug]/page.tsx`  
+`export default async function Page({`  
+  `params,`  
+  `searchParams,`  
+`}: {`  
+  `params: Promise<{ slug: string }>`  
+  `searchParams: Promise<{ [key: string]: string | string[] | undefined }>`  
+`}) {`  
+  `// 1. Await the promises first`  
+  `const { slug } = await params;`  
+  `const { sort } = await searchParams;`  
 
-// app/blog/\[slug\]/page.tsx  
-export default async function Page({  
-params,  
-}: {  
-params: Promise\<{ slug: string }\> // Type is Promise  
-}) {  
-// 1\. Await the promise first  
-const { slug } \= await params;
+  `return <h1>Post: {slug}, Sort: {sort}</h1>;`  
+`}`  
 
-return \<h1\>Post: {slug}\</h1\>;  
-}
-
-text
+`text`  
 
 `### The Shift: Navigation Hooks Location`  
 `*   **The "Dao"**: The routing mechanism has moved from the "Page" concept to the "App" concept.`  
@@ -102,6 +105,16 @@ text
       `return user;`  
     `}`  
     ```` ``` ````
+
+``### Concept: Turbopack (Development Bundler)`  
+`*   **Why**: Next.js 15 stabilizes Turbopack for significantly faster local development server startup and HMR updates.`  
+`*   **How**: Use the `--turbo` flag in your `package.json` scripts.`  
+`*   **Usage**:`  
+    ```json
+    "scripts": {
+      "dev": "next dev --turbo"
+    }
+    ```
 
 `# Rule_Data_and_State`
 
